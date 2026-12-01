@@ -1,0 +1,25 @@
+# PICO VibeLab release configuration; initialized with pico-release-cli-row init.
+
+app:
+  name: "Dice House"
+  slogan: "A little roll. A little possibility."
+  description: "Bring a little chance into your space. Dice House is a simple spatial dice roller with a warm floating panel, a rounded 3D die, and one Roll the dice button. Each roll produces a random number from 1 to 6, with a brief animation and a clear result. View your five most recent rolls and switch between English and Chinese. Use it for tabletop games, quick choices, or small moments of fun."
+  tags: ["vibelab_server_vibe_app_tag_utility"]
+  category: "application"
+  icon: "assets/icon.jpg"
+  landscape: "assets/landscape.png"
+  detail_images: ["assets/detail-1.png", "assets/detail-2.png", "assets/detail-3.png", "assets/detail-4.png"]
+  videos: []
+
+version:
+  name: "1.0.0"
+  notes: "First release with a spatial dice panel, random rolls from 1 to 6, animated feedback, recent results, and English/Chinese language switching."
+
+build:
+  repo_url: "https://github.com/bingxueyeah/dice-house-pico-space"
+  repo_visibility: "public"
+  tech_stack: "unity"
+  ai_tool: "Trae CLI"
+  ai_model: "GPT-6"
+  features: ["none"]
+  teammates: []
